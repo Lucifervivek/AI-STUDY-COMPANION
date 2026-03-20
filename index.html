@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Companion</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div id="app" class="app-container">
+        <!-- Dynamic content will be injected here -->
+    </div>
+
+    <!-- Engagement Analyzer Overlay -->
+    <div id="engagement-overlay" class="overlay hidden">
+        <div class="glass-modal">
+            <h2>Are you losing focus? 😴</h2>
+            <p>Our engagement analyzer noticed you've been inactive.</p>
+            <div class="action-buttons">
+                <button id="btn-continue" class="btn btn-primary">I'm focused, continue</button>
+                <button id="btn-change" class="btn btn-secondary">Change Subject</button>
+                <button id="btn-revise" class="btn btn-accent">Take a Quick Quiz</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
